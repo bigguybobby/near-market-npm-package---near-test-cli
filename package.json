@@ -1,0 +1,14 @@
+{
+  "name": "npm-package---near-test-cli",
+  "version": "1.0.0",
+  "description": "Build a CLI tool for testing NEAR contracts/apps.  **Deliverables:** 1. CLI with intuitive commands ",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "near",
+    "ai"
+  ],
+  "license": "MIT"
+}
